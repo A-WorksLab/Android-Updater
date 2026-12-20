@@ -6,7 +6,7 @@
       "versionCode": 17,
       "versionName": "17.5",
       "apkUrl": "https://example.com/belum-ada.apk",
-      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "sha256": "00000000000111111000000000000000000000000000000000000000000",
       "sizeMb": 19.7,
       "changes": [
         {"category": "Lockscreen", "title": "Jam pudar satu baris", "desc": "Font Six Caps ala ColorOS 16", "screenshot": "https://raw.githubusercontent.com/USERNAME/REPO/main/shots/jam.png"},
