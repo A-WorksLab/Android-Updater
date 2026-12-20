@@ -1,10 +1,10 @@
 {
   "updates": [
     {
-      "package": "com.workslab.updater",
-      "appName": "WorksLab Updater",
-      "versionCode": 3,
-      "versionName": "3.1",
+      "package": "com.android.settings",
+      "appName": "Settings",
+      "versionCode": 17,
+      "versionName": "17.5",
       "apkUrl": "https://example.com/belum-ada.apk",
       "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
       "sizeMb": 19.7,
