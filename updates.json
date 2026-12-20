@@ -3,7 +3,7 @@
     {
       "package": "com.android.settings",
       "appName": "Settings",
-      "versionCode": 801000416'
+      "versionCode": 801000416,
       "versionName": "17.1.0.365"
       "apkUrl": "https://example.com/belum-ada.apk",
       "sha256": "00000000000111111000000000000000000000000000000000000000000",
