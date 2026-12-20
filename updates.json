@@ -1,0 +1,19 @@
+{
+  "updates": [
+    {
+      "package": "com.android.systemui",
+      "appName": "SystemUI",
+      "versionCode": 14,
+      "versionName": "1.4",
+      "apkUrl": "https://github.com/USERNAME/REPO/releases/download/v1.4/SystemUI.apk",
+      "sha256": "ISI_HASH_SHA256_APK",
+      "sizeMb": 18.4,
+      "changes": [
+        {"category": "Lockscreen", "title": "Jam pudar satu baris", "desc": "Font Six Caps ala ColorOS 16", "screenshot": "https://raw.githubusercontent.com/USERNAME/REPO/main/shots/jam.png"},
+        {"category": "Lockscreen", "title": "Widget gaya iOS", "desc": "Tambah widget di lockscreen", "screenshot": "https://raw.githubusercontent.com/USERNAME/REPO/main/shots/widget.png"},
+        {"category": "Lockscreen", "title": "Lirik karaoke 3 baris", "desc": "Sinkron dengan lagu", "screenshot": "https://raw.githubusercontent.com/USERNAME/REPO/main/shots/lirik.png"},
+        {"category": "Fix", "title": "Icon baterai", "desc": "Persen dan icon sudah sama"}
+      ]
+    }
+  ]
+}
