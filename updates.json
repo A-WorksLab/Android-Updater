@@ -3,15 +3,15 @@
     {
       "package": "com.android.settings",
       "appName": "Settings",
-      "versionCode": 801000416,
-      "versionName": "17.1.0.365"
+      "versionCode": 999999999,
+      "versionName": "17.1.0.365",
       "apkUrl": "https://example.com/belum-ada.apk",
-      "sha256": "00000000000111111000000000000000000000000000000000000000000",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
       "sizeMb": 19.7,
       "changes": [
-        {"category": "Lockscreen", "title": "Jam pudar satu baris", "desc": "Font Six Caps ala ColorOS 16", "screenshot": "https://raw.githubusercontent.com/USERNAME/REPO/main/shots/jam.png"},
-        {"category": "Lockscreen", "title": "Widget gaya iOS", "desc": "Tambah widget di lockscreen", "screenshot": "https://raw.githubusercontent.com/USERNAME/REPO/main/shots/widget.png"},
-        {"category": "Lockscreen", "title": "Lirik karaoke 3 baris", "desc": "Sinkron dengan lagu", "screenshot": "https://raw.githubusercontent.com/USERNAME/REPO/main/shots/lirik.png"},
+        {"category": "Lockscreen", "title": "Jam pudar satu baris", "desc": "Font Six Caps ala ColorOS 16", "screenshot": "https://raw.githubusercontent.com/A-WorksLab/Android-Updater/main/shots/jam.png"},
+        {"category": "Lockscreen", "title": "Widget gaya iOS", "desc": "Tambah widget di lockscreen", "screenshot": "https://raw.githubusercontent.com/A-WorksLab/Android-Updater/main/shots/widget.png"},
+        {"category": "Lockscreen", "title": "Lirik karaoke 3 baris", "desc": "Sinkron dengan lagu", "screenshot": "https://raw.githubusercontent.com/A-WorksLab/Android-Updater/main/shots/lirik.png"},
         {"category": "Fix", "title": "Icon baterai", "desc": "Persen dan icon sudah sama"}
       ]
     }
