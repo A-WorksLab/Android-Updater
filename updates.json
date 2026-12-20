@@ -7,7 +7,7 @@
       "versionName": "3.1",
       "apkUrl": "https://example.com/belum-ada.apk",
       "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-      "sizeMb": 18.4,
+      "sizeMb": 19.7,
       "changes": [
         {"category": "Lockscreen", "title": "Jam pudar satu baris", "desc": "Font Six Caps ala ColorOS 16", "screenshot": "https://raw.githubusercontent.com/USERNAME/REPO/main/shots/jam.png"},
         {"category": "Lockscreen", "title": "Widget gaya iOS", "desc": "Tambah widget di lockscreen", "screenshot": "https://raw.githubusercontent.com/USERNAME/REPO/main/shots/widget.png"},
