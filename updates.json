@@ -10,7 +10,7 @@
       "sizeMb": 163.75,
       "changes": [
         {"category": "Lockscreen", "title": "Lyric Lockscreen", "desc": "enable lyric settings", "screenshot": "https://raw.githubusercontent.com/A-WorksLab/Android-Updater/main/shots/jam.png"},
-        {"category": "Lockscreen", "title": "Customisasi Banner", "desc": "Change Banner version", "screenshot": "https://raw.githubusercontent.com/A-WorksLab/Priview-Updater/main/shots/Banner.png"}
+        {"category": "Lockscreen", "title": "Customisasi Banner", "desc": "Change Banner version", "screenshot": "https://raw.githubusercontent.com/A-WorksLab/Priview-Update/main/shots/Banner.png"}
       ]
     }
   ]
