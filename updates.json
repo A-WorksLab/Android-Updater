@@ -3,8 +3,8 @@
     {
       "package": "com.android.settings",
       "appName": "Settings",
-      "versionCode": 801000316,
-      "versionName": "17.1.0.365",
+      "versionCode": 801000325,
+      "versionName": "17.1.0.370",
       "apkUrl": "https://example.com/belum-ada.apk",
       "sha256": "82f904e7a1ef81b0a76f5a32c725a00abb9109bf960aa9c71076c8ed06d1aaf1",
       "sizeMb": 163.75,
