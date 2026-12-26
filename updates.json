@@ -3,16 +3,14 @@
     {
       "package": "com.android.settings",
       "appName": "Settings",
-      "versionCode": 999999999,
+      "versionCode": 801000316,
       "versionName": "17.1.0.365",
       "apkUrl": "https://example.com/belum-ada.apk",
-      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-      "sizeMb": 19.7,
+      "sha256": "82f904e7a1ef81b0a76f5a32c725a00abb9109bf960aa9c71076c8ed06d1aaf1",
+      "sizeMb": 163.75,
       "changes": [
-        {"category": "Lockscreen", "title": "Jam pudar satu baris", "desc": "Font Six Caps ala ColorOS 16", "screenshot": "https://raw.githubusercontent.com/A-WorksLab/Android-Updater/main/shots/jam.png"},
-        {"category": "Lockscreen", "title": "Widget gaya iOS", "desc": "Tambah widget di lockscreen", "screenshot": "https://raw.githubusercontent.com/A-WorksLab/Android-Updater/main/shots/widget.png"},
-        {"category": "Lockscreen", "title": "Lirik karaoke 3 baris", "desc": "Sinkron dengan lagu", "screenshot": "https://raw.githubusercontent.com/A-WorksLab/Android-Updater/main/shots/lirik.png"},
-        {"category": "Fix", "title": "Icon baterai", "desc": "Persen dan icon sudah sama"}
+        {"category": "Lockscreen", "title": "Lyric Lockscreen", "desc": "enable lyric settings", "screenshot": "https://raw.githubusercontent.com/A-WorksLab/Android-Updater/main/shots/jam.png"},
+        {"category": "Lockscreen", "title": "Customisasi Banner", "desc": "Change Banner version", "screenshot": "https://raw.githubusercontent.com/A-WorksLab/Android-Updater/main/shots/widget.png"},
       ]
     }
   ]
